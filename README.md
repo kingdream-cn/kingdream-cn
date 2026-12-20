@@ -64,11 +64,11 @@
 ## 最近在写
 
 <!-- BLOG-POST-LIST:START -->
+- [机器人小团队的代码和任务怎么管](https://kingdream-cn.github.io/2026/12/19/robotics-team-collaboration/)
 - [八界杯决赛复盘｜我们用一周教机器人陪孩子玩寻宝](https://kingdream-cn.github.io/2026/12/15/bajie-treasure-hunt/)
 - [ROS 中的仿真有哪几种](https://kingdream-cn.github.io/2026/12/09/ros-simulation-types/)
 - [二十几行写个 MCP server](https://kingdream-cn.github.io/2026/11/21/mcp-llm-to-agent-skill/)
 - [我给具身智能周刊写了个编刊工具](https://kingdream-cn.github.io/2026/11/15/weekly-automation-skill/)
-- [从确定性编程到「奖励函数编程」](https://kingdream-cn.github.io/2026/10/31/microduck-reward-function-programming/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🚧 正在进行 & 下周计划
